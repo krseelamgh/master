@@ -40,14 +40,3 @@ models:
     # Applies to all files under models/example/
     example:
       +materialized: table
-
-seeds:
-  my_dbt_project:
-    +schema: seeds
-    +quote_columns: false
-    state_region_mapping:
-      +column_types:
-        state: varchar(50)
-        region: varchar(20)
-        zone: varchar(50)
-        country_name: varchar(100)
