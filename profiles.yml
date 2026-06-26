@@ -1,0 +1,9 @@
+my_project:
+  outputs:
+    dev:
+      type: snowflake
+      schema: FINTRUST_ANALYTICS
+    prod:
+      type: snowflake
+      schema: FINTRUST_ANALYTICS
+  target: dev
